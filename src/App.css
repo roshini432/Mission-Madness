@@ -1,0 +1,166 @@
+/* 🎨 Global Styles */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🎯 App Container */
+.app {
+  padding: 30px;
+}
+
+/* 🏆 Title */
+h1 {
+  font-size: 3rem;
+  margin-bottom: 25px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* 👤 Player Cards */
+.player-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 15px;
+  margin: 12px auto;
+  width: 280px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.player-card:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.player-name {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.points {
+  background: #ffcc00;
+  color: black;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+/* 👑 Mission Master & Challengers */
+.mission-master,
+.challengers {
+  margin: 15px 0;
+  font-size: 1.2rem;
+}
+
+/* 🎲 Button */
+button {
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  border: none;
+  padding: 12px 22px;
+  margin: 18px 0;
+  border-radius: 25px;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.08);
+  background: linear-gradient(135deg, #dd2476, #ff512f);
+}
+
+/* 📜 Missions Left */
+.missions-left {
+  font-size: 1.1rem;
+  margin-top: 12px;
+}
+.timer.low-time {
+  color: red;
+  font-weight: bold;
+}
+
+.submit-btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.success-msg {
+  color: green;
+  font-weight: bold;
+  margin-top: 10px;
+}
+/* Center the start screen vertically and horizontally */
+.start-screen {
+  height: 100vh; /* full viewport height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Style the play button */
+.play-button {
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  color: white;
+  font-size: 1.8rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.play-button:hover {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #dd2476, #ff512f);
+}
+.stop-music-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #ff5e5e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+/* 🧩 Page Container for routing screens */
+.page {
+  height: 100vh;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 📂 Domain & Player selection button spacing */
+.page button {
+  margin: 12px;
+  min-width: 200px;
+}
+
+/* 🚨 Emphasize domain heading */
+.page h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+
