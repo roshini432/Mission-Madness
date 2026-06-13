@@ -1,70 +1,73 @@
-# Getting Started with Create React App
+Mission Madness:
+Project Overview:
+Mission Madness is a React.js-based multiplayer party game designed to provide an engaging and interactive gaming experience. The application assigns random missions to players, who must complete them within a fixed time limit. One player acts as the Mission Master, while the remaining players participate as challengers. The game automatically evaluates outcomes and updates player scores based on mission completion.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Features:
+>Random mission generation
+>Mission Master and Challenger roles
+>30-second countdown timer
+>Automatic score calculation
+>Background music and countdown sound effects
+>Interactive user interface
+>Option to stop background music
+>Responsive and user-friendly design
+Technologies Used:
+>React.js
+>JavaScript (ES6)
+>HTML5
+>CSS3
+>React Hooks (useState, useEffect, useRef)
+>Web Audio API
+Project Structure:
+Mission-Madness/
+│
+├── public/
+│
+├── src/
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│   └── index.css
+│
+├── package.json
+├── package-lock.json
+├── .gitignore
+└── README.md
+Installation
+Clone the repository
+git clone https://github.com/roshini432/Mission-Madness.git
+Navigate to the project directory
+cd Mission-Madness
+Install dependencies
+npm install
+Start the development server
+npm start
 
-## Available Scripts
+The application will run locally at:
 
-In the project directory, you can run:
-
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+http://localhost:3000
+Gameplay:
+>Launch the application and click the Play button.
+>A random mission is displayed.
+>One player serves as the Mission Master.
+>The remaining players become Challengers.
+>Challengers have 30 seconds to complete the assigned mission.
+>Each challenger is marked as either Completed or Failed.
+>Scores are updated automatically according to the game rules.
+>Select Next Mission to continue the game.
+Scoring Rules:
+>Each successful challenger receives 1 point.
+>If all challengers fail, the Mission Master receives 2 points.
+>If one challenger succeeds, that challenger receives 1 point, and the Mission Master receives 1 point.
+>If all challengers succeed, each challenger receives 1 point.
+Future Enhancements:
+>Custom player names
+>Multiple game categories
+>Difficulty levels
+>Mission Master rotation
+>Leaderboard
+>Improved animations and sound effects
+>Mobile-responsive enhancements
+>Multiplayer support
+Author:
+BHUMENI ROSHINI
